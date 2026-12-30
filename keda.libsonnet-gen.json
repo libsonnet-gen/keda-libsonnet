@@ -1,0 +1,10 @@
+{
+  "description": "keda jsonnet library",
+  "groups": "keda.sh",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/kedacore/keda",
+    "crdPath": "config/crd/bases",
+    "versionLimit": 4
+  }
+}
